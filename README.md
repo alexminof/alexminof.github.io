@@ -1,4 +1,4 @@
-# Portfolio — Alex Miño
+# Portfolio — Alex Jesús Miño Foschiatti
 
 Sitio personal publicado con **GitHub Pages**.
 
