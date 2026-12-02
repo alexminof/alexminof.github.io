@@ -2,7 +2,7 @@
 
 Sitio personal publicado con **GitHub Pages**.
 
-- 🔗 URL: https://alexin2018.github.io/
+- 🔗 URL: https://alexminof.github.io/
 - 🧱 Stack: HTML + CSS (sin build, sin dependencias)
 - 📄 Archivos: `index.html`, `styles.css`
 
